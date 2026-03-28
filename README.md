@@ -12,10 +12,10 @@ If you like testing on real hardware, digging into boot chains, and making broke
 
 ## What lives here
 
-- `ÄºçÑÿæß`: ðÝæ Íøµ¶ß æþÑå.
-- `äºçñÿæß-ö£þµæ`: §Ðµæåñ ¾þç £Ýµåýñß çæþÑå.
-- `ËÖË`: øñÝ ½þµøçæþÑ åæñÿ§Ðæ.
-- `ñß7µæ_ëöë`: øñÝ ñß7µæ æñÿ§ Ðæåñ ðÝ §þµ æþÑåÝ.
+- `Peacock`: Your first step to the system, this one helps you build images.
+- `PRP`: A recovery environment speficially for PeacockOS, written from scratch.
+- `MinKernel`: Chainloder for Mediatek devices, inspired by lk2nd.
+- `lk2nd`: A fork of an amazing project, our changes for now only include visual flare...
 
 ## Why we do this
 
@@ -24,5 +24,4 @@ Good hardware still deserves good software.
 
 ## Join in
 
-Open an issue, send a patch, or test on your device and report back.
-Every real test helps.
+Keep your eyes peeled, We'll just need to make the code less stupid. (Though no guarantees, we'll appreciate your input/issues/patches)
