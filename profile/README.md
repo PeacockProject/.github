@@ -12,10 +12,11 @@ If you like testing on real hardware, digging into boot chains, and making broke
 
 ## What lives here
 
-- `ÄºçÑÿæß`: ðÝæ Íøµ¶ß æþÑå.
-- `äºçñÿæß-ö£þµæ`: §Ðµæåñ ¾þç £Ýµåýñß çæþÑå.
-- `ËÖË`: øñÝ ½þµøçæþÑ åæñÿ§Ðæ.
-- `ñß7µæ_ëöë`: øñÝ ñß7µæ æñÿ§ Ðæåñ ðÝ §þµ æþÑåÝ.
+- `Peacock`: Your entryway to the system, builds images for you to be flashed into the target device.
+- `peacock-ports`: Package repository, hosts everything OS related.
+- `PRP`: Recovery project built from ground up for peacockOS.
+- `MinKernel`: A chainloader project for MTK, inspired by the great work of lk2nd project, allows you to boot into the operating system.
+- `lk2nd`: Afforementioned project, same principle, just with a little visual flare.
 
 ## Why we do this
 
@@ -24,5 +25,4 @@ Good hardware still deserves good software.
 
 ## Join in
 
-Open an issue, send a patch, or test on your device and report back.
-Every real test helps.
+To be public soon, keep your eyes peeled until we un-stupid the code. (no guarantees for the un-stupid part)
