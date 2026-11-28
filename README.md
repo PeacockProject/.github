@@ -14,8 +14,9 @@ you are in the right place.
 ## How it fits together
 
 PeacockOS is the **base layer**. It owns the root filesystem (`LABEL=ROOT`),
-the kernel, firmware, init (`peacock-init`, PID 1), and the persistent
-`/peacock`, `/apps`, `/compat`, and `/data` trees. A conventional distro
+the kernel, firmware, init (`peacock-init`, PID 1), the persistent `/apps`,
+`/compat`, and `/data` trees, and base configuration under `/etc/peacock`.
+A conventional distro
 (Arch, Debian, Alpine, Fedora, Void, Kali, openSUSE, …) is installed as a
 **flavor** under `/flavors/<flavor>` and entered as a namespaced guest by
 `peacock-init`. The base provides the boot chain and supervision; the flavor
